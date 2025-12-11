@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NASUHA ROSLI - Personal Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    /* BODY BACKGROUND SAME AS GALLERY PAGE */
+    body {
+        font-family: 'Serif', Times New Roman, Georgia, Garamond;
+        margin: 0;
+        padding: 0;
+        background-image: url(background2.jpg);
+        background-repeat: repeat;
+        background-position: top left;
+        background-size: auto;
+        color: #321414;
+        font-size: 18px;
+    }
+
+
+header {
+    background-image: url(header5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1em;
+}
+
+header h1 {
+    font-size: 48px;
+    color: #000;
+    margin: 0;
+    font-family: "DM Serif Display", serif;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #000;
+    animation: headShake 1s infinite;
+}
+
+    /* NAVIGATION SAME AS EXTRACURRICULAR PAGE */
+    nav {
+        display: flex;
+        justify-content: center;
+        background-color: #0A1A2F;
+        padding: 12px 0; /* Match Extracurricular */
+    }
+
+    nav a {
+        color: #f5f5dc;
+        text-decoration: none;
+        padding: 8px 15px; /* Match Extracurricular */
+        margin: 0 10px;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+        font-size: 16px;
+    }
+
+    nav a:hover {
+        background-color: #ADD8E6;
+    }
+
+    /* CONTACT FORM CONTAINER */
+    .container {
+        max-width: 900px;
+        margin: 40px auto;
+        background: rgba(255,255,255,0.8);
+        padding: 30px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 32px;
+        background-color: #0A1A2F;
+        color: white;
+        display: inline-block;
+        padding: 10px 25px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .contact-buttons {
+        margin: 25px 0;
+    }
+
+    .contact-buttons a {
+        display: inline-block;
+        padding: 10px 18px;
+        margin: 8px;
+        font-size: 16px;
+        color: white;
+        background-color: #0A1A2F;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .contact-buttons a i {
+        margin-right: 8px;
+    }
+
+    .contact-buttons a:hover {
+        background-color: #445569;
+    }
+
+    form {
+        margin-top: 25px;
+        text-align: left;
+        padding: 0 10px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #444;
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+
+    button {
+        padding: 10px 20px;
+        background-color: #0A1A2F;
+        color: white;
+        border: none;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #445569;
+    }
+
+    footer {
+        background-color: #0A1A2F;
+        text-align: center;
+        padding: 0.5em;
+        margin-top: 40px;
+        color: #fff;
+        font-size: 14px;
+    }
+
+    @media screen and (max-width: 800px) {
+        nav {
+            flex-direction: column;
+        }
+        nav a {
+            margin: 5px 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NASUHA ROSLI</h1>
+    <p class="animate__animated animate__headShake animate__infinite">Welcome to my E-Resume!</p>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="personalinformation.html">Personal Information</a>
+    <a href="extracurricular.html">Extracurricular</a>
+    <a href="educations.html">Educations</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="mycontact.html">My Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Contact Me</h2>
+
+    <p style="font-size:18px; margin-bottom:20px;">
+        Feel free to reach me through any of the platforms below:
+    </p>
+
+    <div class="contact-buttons">
+        <a href="https://www.instagram.com/suharsli_?igsh=MXA5ZmRzeDQ2dzBqMw==" target="_blank">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a href="http://www.wasap.my/+60138459714/" target="_blank">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+
+        <a href="https://www.linkedin.com/in/nasuha-rosli-2311ba346/" target="_blank">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+    </div>
+
+    <form action="mailto:nurulnasuharosli11@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Enter your name" required>
+        <input type="email" name="Email" placeholder="Enter your email" required>
+        <textarea name="Message" rows="5" placeholder="Write your message here" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2025 Nasuha Rosli. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

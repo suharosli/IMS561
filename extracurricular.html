@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NASUHA ROSLI - Personal Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Serif', Times New Roman, Georgia, Garamond;
+    margin: 0;
+    padding: 0;
+    background-image: url(background2.jpg);
+    background-repeat: repeat;
+    background-position: top left;
+    background-size: auto;
+    color: #321414;
+    font-size: 16px;
+}
+
+header {
+    background-image: url(header5.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1em;
+}
+
+header h1 {
+    font-size: 48px;
+    color: #000;
+    margin: 0;
+    font-family: "DM Serif Display", serif;
+}
+
+header p {
+    font-size: 20px;
+    color: #000;
+    margin-top: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #0A1A2F;
+    padding: 12px 0;
+}
+
+nav a {
+    color: #f5f5dc;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 0 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #ADD8E6;
+    color: #000;
+}
+
+.content-wrapper {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 28px;
+    color: #fff;
+    background-color: #0A1A2F;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: default;
+}
+
+h4 {
+    font-size: 18px;
+    color: #000;
+    font-weight: normal;
+    margin: 1px 0;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 8px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.column {
+    flex: 1 0 21%; 
+    max-width: 21%;
+    padding: 6px;
+}
+
+.column img {
+    width: 100%;
+    height: 180px;     /* <-- SAME SIZE */
+    object-fit: cover; /* <-- CROPS NICELY */
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.column img:hover {
+    opacity: 0.85;
+}
+
+.popup-box {
+    display: none;
+    position: relative;
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+.popup-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.closebtn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: black;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#imgtext {
+    text-align: center;
+    padding: 10px 0;
+    color: #000;
+    font-size: 16px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 0.5em;
+    background-color: #0A1A2F; 
+    color: #fff;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 800px) {
+    .column { flex: 1 0 46%; max-width: 46%; }
+}
+
+@media screen and (max-width: 500px) {
+    .column { flex: 1 0 90%; max-width: 90%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NASUHA ROSLI</h1>
+    <p class="animate__animated animate__headShake animate__infinite">Welcome to my E-Resume!</p>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="personalinformation.html">Personal Information</a>
+    <a href="extracurricular.html">Extracurricular</a>
+    <a href="educations.html">Educations</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="mycontact.html">My Contact</a>
+</nav>
+
+
+<div class="content-wrapper" style="text-align:center;">
+  <h3>Projects & Activities</h3>
+  <h4><strong>International SULAM</strong></h4>
+  <h4>Associated with Universitas Airlangga</h4>
+  <h4>International Service Learning Malaysia-University for Society (SULAM) as Bureau of Outreach & Communication: Sharing Knowledge and Information Skills Among Students UiTM Kedah Library in Diploma Informatics and Universitas Airlangga (UNAIR) Indonesia.</h4>
+  <p>Click on the images below:</p>
+</div>
+
+<div class="content-wrapper row" id="section1">
+  <div class="column"><img src="sulam1.jpg" alt="Nature" onclick="openImg(this,'popup1');"></div>
+  <div class="column"><img src="sulam2.jpg" alt="Snow" onclick="openImg(this,'popup1');"></div>
+  <div class="column"><img src="sulam3.jpg" alt="Mountains" onclick="openImg(this,'popup1');"></div>
+  <div class="column"><img src="sulam4.jpg" alt="Lights" onclick="openImg(this,'popup1');"></div>
+</div>
+
+<div class="popup-box" id="popup1">
+  <span class="closebtn" onclick="closeImg('popup1');">&times;</span>
+  <img id="img1">
+  <div id="text1"></div>
+</div>
+
+
+
+
+<div class="content-wrapper" style="text-align:center;">
+  <h4><strong>Children's Program</strong></h4>
+  <h4>Associated with The Office of Library and Knowledge Management, Universiti Malaysia Kelantan</h4>
+  <h4>Committee member for a children's program during my internship. The program focused on engaging children and interesting activities such as coloring, puzzles, and aerobics.</h4>
+</div>
+
+<div class="content-wrapper row" id="section2">
+  <div class="column"><img src="childrenprogram1.jpg" alt="Nature" onclick="openImg(this,'popup2');"></div>
+  <div class="column"><img src="childrenprogram2.jpg" alt="Snow" onclick="openImg(this,'popup2');"></div>
+  <div class="column"><img src="childrenprogram3.jpg" alt="Mountains" onclick="openImg(this,'popup2');"></div>
+  <div class="column"><img src="childrenprogram4.jpg" alt="Lights" onclick="openImg(this,'popup2');"></div>
+</div>
+
+<div class="popup-box" id="popup2">
+  <span class="closebtn" onclick="closeImg('popup2');">&times;</span>
+  <img id="img2">
+  <div id="text2"></div>
+</div>
+
+
+
+
+<div class="content-wrapper" style="text-align:center;">
+  <h4><strong>Participation at CONSAL 2025</strong></h4>
+  <h4>Associated with Perpustakaan Negara Malaysia</h4>
+  <h4>Participated in #CONSAL2025 organized by PNM (#CONSALXIX2025), gaining insights into the latest developments and trends in library and knowledge management.</h4>
+</div>
+
+<div class="content-wrapper row" id="section3">
+  <div class="column"><img src="ex1.jpg" alt="Nature" onclick="openImg(this,'popup3');"></div>
+  <div class="column"><img src="ex2.jpg" alt="Snow" onclick="openImg(this,'popup3');"></div>
+  <div class="column"><img src="ex3.jpg" alt="Mountains" onclick="openImg(this,'popup3');"></div>
+  <div class="column"><img src="ex4.jpg" alt="Lights" onclick="openImg(this,'popup3');"></div>
+</div>
+
+<div class="popup-box" id="popup3">
+  <span class="closebtn" onclick="closeImg('popup3');">&times;</span>
+  <img id="img3">
+  <div id="text3"></div>
+</div>
+
+
+
+
+<div class="content-wrapper" style="text-align:center;">
+  <h4><strong>Program Quest With Vomer</strong></h4>
+</div>
+
+<div class="content-wrapper row" id="section4">
+  <div class="column"><img src="ex5.jpg" alt="Nature" onclick="openImg(this,'popup4');"></div>
+  <div class="column"><img src="ex6.jpg" alt="Snow" onclick="openImg(this,'popup4');"></div>
+  <div class="column"><img src="ex7.jpg" alt="Mountains" onclick="openImg(this,'popup4');"></div>
+  <div class="column"><img src="ex8.jpg" alt="Lights" onclick="openImg(this,'popup4');"></div>
+</div>
+
+<div class="popup-box" id="popup4">
+  <span class="closebtn" onclick="closeImg('popup4');">&times;</span>
+  <img id="img4">
+  <div id="text4"></div>
+</div>
+
+
+
+
+<div class="content-wrapper" style="text-align:center;">
+  <h4><strong>Occupational Safety and Health Coordinator (OSH-C)</strong></h4>
+</div>
+
+<div class="content-wrapper row" id="section5">
+  <div class="column"><img src="ex9.jpg" alt="Nature" onclick="openImg(this,'popup5');"></div>
+  <div class="column"><img src="ex10.jpg" alt="Snow" onclick="openImg(this,'popup5');"></div>
+</div>
+
+<div class="popup-box" id="popup5">
+  <span class="closebtn" onclick="closeImg('popup5');">&times;</span>
+  <img id="img5">
+  <div id="text5"></div>
+</div>
+
+
+
+<script>
+function openImg(img, boxId) {
+    const popup = document.getElementById(boxId);
+    const popupImg = popup.querySelector("img");
+    const popupText = popup.querySelector("div");
+
+    popupImg.src = img.src;
+    popupText.innerHTML = img.alt;
+    popup.style.display = "block";
+}
+
+function closeImg(boxId) {
+    document.getElementById(boxId).style.display = "none";
+}
+</script>
+
+
+<footer>
+    <p>&copy; 2025 Nasuha Rosli. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
